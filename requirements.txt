@@ -1,0 +1,2 @@
+pynput==1.7.7
+colorama==0.4.6
